@@ -1,6 +1,4 @@
-
-],
-  "buses": [
+"buses": [
     {
       "id": "BUS001",
       "operatorId": "OP01",
@@ -120,7 +118,7 @@
       "arrivalTime": "17:00",
       "journeyDate": "2026-12-05",
       "fare": 630,
-      "availableSeats": 39,
+      "availableSeats": 36,
       "totalSeats": 36,
       "amenities": [
         "Charging Point"
@@ -455,7 +453,7 @@
       "arrivalTime": "14:30",
       "journeyDate": "2026-12-06",
       "fare": 550,
-      "availableSeats": 40,
+      "availableSeats": 36,
       "totalSeats": 36,
       "amenities": [
         "AC",
@@ -561,7 +559,7 @@
       "arrivalTime": "20:00",
       "journeyDate": "2026-12-07",
       "fare": 840,
-      "availableSeats": 38,
+      "availableSeats": 36,
       "totalSeats": 36,
       "amenities": [
         "Charging Point"
@@ -896,7 +894,7 @@
       "arrivalTime": "23:30",
       "journeyDate": "2026-12-08",
       "fare": 1340,
-      "availableSeats": 39,
+      "availableSeats": 36,
       "totalSeats": 36,
       "amenities": [
         "AC",
@@ -1002,7 +1000,7 @@
       "arrivalTime": "15:00",
       "journeyDate": "2026-12-08",
       "fare": 470,
-      "availableSeats": 37,
+      "availableSeats": 36,
       "totalSeats": 36,
       "amenities": [
         "Charging Point"
